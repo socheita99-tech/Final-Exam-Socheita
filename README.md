@@ -1,6 +1,6 @@
 # Student Management System
 
-A web-based **Student Management System** developed using **Laravel 13** and **MySQL** for managing student and department information.
+A web-based **Student Management System** developed using **Laravel 13** and **MySQL**. This project helps manage student information and departments efficiently.
 
 ## Project Information
 
@@ -10,9 +10,9 @@ A web-based **Student Management System** developed using **Laravel 13** and **M
 | Framework | Laravel 13 |
 | PHP Version | PHP 8.3+ |
 | Database | MySQL |
-| Frontend | HTML, CSS, Bootstrap (if configured) |
+| Frontend | HTML, CSS, JavaScript |
 | Project Type | Final Exam Project |
-| GitHub | [Final-Exam-Socheita](https://github.com/socheita99-tech/Final-Exam-Socheita) |
+| Repository | [GitHub Repository](https://github.com/socheita99-tech/Final-Exam-Socheita) |
 
 ## Features
 
@@ -38,12 +38,13 @@ A web-based **Student Management System** developed using **Laravel 13** and **M
 ## Technologies Used
 
 - Laravel 13
-- PHP
+- PHP 8.3
 - MySQL
 - HTML5
 - CSS3
 - JavaScript
-- Git & GitHub
+- Git
+- GitHub
 
 ## Database Structure
 
@@ -79,13 +80,15 @@ npm run build
 
 ### Step 4: Configure Environment
 
-Copy `.env.example` to `.env`.
+Copy `.env.example` and rename the copy to `.env`.
 
 ```bash
 php artisan key:generate
 ```
 
-Configure your MySQL database in `.env`:
+### Step 5: Configure MySQL Database
+
+Open `.env` and configure your database:
 
 ```env
 DB_CONNECTION=mysql
@@ -96,13 +99,15 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-### Step 5: Run Database Migrations
+Create the `student_management` database in MySQL before running migrations.
+
+### Step 6: Run Migrations
 
 ```bash
 php artisan migrate
 ```
 
-### Step 6: Start Laravel Server
+### Step 7: Start the Application
 
 ```bash
 php artisan serve
@@ -118,20 +123,20 @@ http://127.0.0.1:8000
 |---|---|
 | Login | `/` |
 | Register | `/register` |
-| Students | `/students` |
+| Student List | `/students` |
 | Add Student | `/students/create` |
-| Departments | `/departments` |
+| Department List | `/departments` |
 | Add Department | `/departments/create` |
 
 ## GitHub Repository
 
-[https://github.com/socheita99-tech/Final-Exam-Socheita](https://github.com/socheita99-tech/Final-Exam-Socheita)
+[Final-Exam-Socheita](https://github.com/socheita99-tech/Final-Exam-Socheita)
 
 ## Author
 
 **Student Management System – Final Exam Project**
 
-Developed with Laravel 13 and MySQL.
+Developed using Laravel 13 and MySQL.
 
 ## License
 
