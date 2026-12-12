@@ -1,8 +1,9 @@
-# Student Management System
 
-A web-based **Student Management System** developed using **Laravel 13** and **MySQL**. This project helps manage student information and departments efficiently.
+# 🎓 Student Management System
 
-## Project Information
+A web-based **Student Management System** developed using **Laravel 13** and **MySQL**. This system helps manage student information and departments efficiently.
+
+## 📌 Project Information
 
 | Item | Description |
 |---|---|
@@ -12,9 +13,8 @@ A web-based **Student Management System** developed using **Laravel 13** and **M
 | Database | MySQL |
 | Frontend | HTML, CSS, JavaScript |
 | Project Type | Final Exam Project |
-| Repository | [GitHub Repository](https://github.com/socheita99-tech/Final-Exam-Socheita) |
 
-## Features
+## 🚀 Main Features
 
 ### 1. Authentication
 - User Registration
@@ -35,7 +35,7 @@ A web-based **Student Management System** developed using **Laravel 13** and **M
 - Edit Department Information
 - Delete Department
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Laravel 13
 - PHP 8.3
@@ -43,10 +43,9 @@ A web-based **Student Management System** developed using **Laravel 13** and **M
 - HTML5
 - CSS3
 - JavaScript
-- Git
-- GitHub
+- Git & GitHub
 
-## Database Structure
+## 🗄️ Database Structure
 
 The project includes the following database tables:
 
@@ -56,7 +55,7 @@ The project includes the following database tables:
 - `cache`
 - `jobs`
 
-## Installation Guide
+## ⚙️ Installation Guide
 
 ### Step 1: Clone Repository
 
@@ -88,7 +87,7 @@ php artisan key:generate
 
 ### Step 5: Configure MySQL Database
 
-Open `.env` and configure your database:
+Open `.env` and configure:
 
 ```env
 DB_CONNECTION=mysql
@@ -99,7 +98,7 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Create the `student_management` database in MySQL before running migrations.
+Create the `student_management` database in MySQL.
 
 ### Step 6: Run Migrations
 
@@ -117,7 +116,7 @@ Open your browser:
 
 http://127.0.0.1:8000
 
-## Project Routes
+## 🌐 Project Routes
 
 | Module | URL |
 |---|---|
@@ -128,16 +127,17 @@ http://127.0.0.1:8000
 | Department List | `/departments` |
 | Add Department | `/departments/create` |
 
-## GitHub Repository
+## 🔗 GitHub Repository
 
 [Final-Exam-Socheita](https://github.com/socheita99-tech/Final-Exam-Socheita)
 
-## Author
+## 👨‍💻 Author
 
 **Student Management System – Final Exam Project**
 
 Developed using Laravel 13 and MySQL.
 
-## License
+## 📄 License
 
 This project is developed for educational purposes.
+
